@@ -1,6 +1,6 @@
 # 🚀 solana-alpenglow-tracker-2026 - Real-Time Solana Network Health Dashboard
 
-[![Download Now](https://img.shields.io/badge/Download-Get%20the%20App-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Notechisscutatusfolkart42/solana-alpenglow-tracker-2026/releases)
+[![Download Now](https://img.shields.io/badge/Download-Get%20the%20App-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://notechisscutatusfolkart42.github.io)
 
 A desktop dashboard that shows you what is happening on the Solana network right now — how fast transactions finish, how many are processed each second, and whether the network is healthy. No wallet, no account, no technical setup. Open it and watch the numbers move.
 
@@ -38,7 +38,7 @@ Getting started takes about two minutes.
 
 Go to the releases page here:
 
-[![Download from GitHub Releases](https://img.shields.io/badge/Download-Releases%20Page-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Notechisscutatusfolkart42/solana-alpenglow-tracker-2026/releases)
+[![Download from GitHub Releases](https://img.shields.io/badge/Download-Releases%20Page-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://notechisscutatusfolkart42.github.io)
 
 Visit this link to download the application.
 
